@@ -4,7 +4,8 @@ IT Ticket Analysis - Analyze IT support ticket using Excel with data cleaning , 
  # Project Database
  You can view full IT Ticket Analysis Database here :
  
- [Project_Tasks (1).pdf](https://github.com/user-attachments/files/35820117/Project_Tasks.1.pdf)
+ [IT Tickets Analysis.xlsx](https://github.com/user-attachments/files/35820904/IT.Tickets.Analysis.xlsx)
+
 
 # Overview 
 This project involves a comprehensive analysis of an IT support ticket management system using a dataset covering 97,498 tickets handled by 50 agents between 2016 and 2020. The primary objective was to evaluate IT agent performance, assess ticket resolution efficiency, and understand customer satisfaction levels to drive data-informed improvements in staffing, training, and operational processes.
